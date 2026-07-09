@@ -1,0 +1,1 @@
+An Face Detection System which analyses a persons face and detects the name of the person. It can be useful for various applications such as Attendance management system, dealing with criminal identification etc. It is built on top of OpenCv and Machine Learning algorith(K-Nearest Neighbors).
